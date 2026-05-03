@@ -1,0 +1,425 @@
+{
+    "https://cartune-euro.ru/autopart-product/0100000064afc496ce0da34d/": {
+        "fingerprint": "3dad667387acafa09f8f2253009df3df",
+        "raw_data": {
+            "h1_title": "АКПП 6L45 BMW 3 2007 E91 N52B25AF 24007566249",
+            "brand": "BMW",
+            "price_raw": "29999",
+            "oldprice_raw": "",
+            "currency": "RUB",
+            "images": [
+                "https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/36/0011_36_132.jpg",
+                "https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/36/0011_36_133.jpg",
+                "https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/36/0011_36_134.jpg",
+                "https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/36/0011_36_135.jpg",
+                "https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/36/0011_36_136.jpg"
+            ],
+            "specs": {
+                "Марка": "BMW",
+                "Модель": "3",
+                "Кузов": "E91",
+                "Двигатель": "N52B25AF",
+                "Год": "2007",
+                "Номер по производителю": "24007566249",
+                "Производитель": "BMW",
+                "Пробег": "99 229 км"
+            },
+            "available": true,
+            "category_name": "АКПП 6L45",
+            "category_usp": "",
+            "description_usp": "Контрактная АКПП 6L45 для BMW 3 E91 с пробегом 99 229 км, оригинал",
+            "sales_notes": "Пробег 99 229 км, аукционный лист, доставка по РФ",
+            "custom_labels": [
+                "АКПП 6L45",
+                "BMW",
+                "Б/У",
+                "Контрактный"
+            ],
+            "variations": [
+                {
+                    "title": "АКПП 6L45 BMW 3 2007 E91 N52B25AF",
+                    "description": "Контрактная АКПП 6L45 для BMW 3 E91 с двигателем N52B25AF. Пробег 99 229 км, аукционный лист из Японии. Гарантия, доставка по РФ."
+                },
+                {
+                    "title": "АКПП 6L45 BMW 3 2007 E91 N52B25AF",
+                    "description": "Оригинальная АКПП 6L45 с пробегом 99 229 км. Подходит для BMW 3 E91 2007 года. В наличии в Москве, возможна отправка."
+                },
+                {
+                    "title": "АКПП 6L45 BMW 3 2007 E91 N52B25AF",
+                    "description": "Контрактная коробка передач 6L45 для BMW 3 E91. Пробег 99 229 км, аукционный лист. Доставка по России, самовывоз из Видного."
+                },
+                {
+                    "title": "АКПП 6L45 BMW 3 2007 E91 N52B25AF",
+                    "description": "АКПП 6L45 от BMW 3 E91 2007 года. Оригинальный пробег 99 229 км, подтвержденный аукционным листом. Гарантия качества."
+                }
+            ],
+            "ai_templates": {},
+            "selectors": {},
+            "semantic_pattern": "Контрактная {category_name} для {brand} {specs[Модель]} {specs[Кузов]} {specs[Год]} с двигателем {specs[Двигатель]}, пробег {specs[Пробег]}"
+        },
+        "last_seen": "2026-05-04T01:02:16.104697"
+    },
+    "https://cartune-euro.ru/autopart-product/0100000064afc496ce0eb5b3/": {
+        "fingerprint": "f34caf87d427a564d1734b49be328e49",
+        "raw_data": {
+            "h1_title": "АКПП 6L45 BMW 1 2009 E87 N52B30AF 24007614275",
+            "brand": "BMW",
+            "price_raw": "34999",
+            "oldprice_raw": "",
+            "currency": "RUB",
+            "images": [
+                "https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0004/35/0004_35_588.jpg",
+                "https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0004/35/0004_35_589.jpg",
+                "https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0004/35/0004_35_590.jpg",
+                "https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0004/35/0004_35_591.jpg",
+                "https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0004/35/0004_35_592.jpg"
+            ],
+            "specs": {
+                "Марка": "BMW",
+                "Модель": "1",
+                "Кузов": "E87",
+                "Двигатель": "N52B30AF",
+                "Год": "2009",
+                "Номер по производителю": "24007614275",
+                "Производитель": "BMW",
+                "Кросс-номера": "24007594322",
+                "Пробег": "69 080 км"
+            },
+            "available": true,
+            "category_name": "АКПП 6L45",
+            "category_usp": "",
+            "description_usp": "Контрактная АКПП 6L45 для BMW 1 (E87) 2009 с двигателем N52B30AF, пробег 69 080 км",
+            "sales_notes": "Пробег 69 080 км, аукционный лист, гарантия",
+            "custom_labels": [
+                "АКПП 6L45",
+                "BMW",
+                "Б/У",
+                "Контрактный"
+            ],
+            "variations": [
+                {
+                    "title": "АКПП 6L45 BMW 1 2009 E87 N52B30AF",
+                    "description": "Контрактная автоматическая коробка передач 6L45 для BMW 1 серии (E87) 2009 года с двигателем N52B30AF. Оригинальный пробег 69 080 км, аукционный лист из Японии. Номер 24007614275, кросс 24007594322."
+                },
+                {
+                    "title": "АКПП 6L45 BMW 1 2009 E87 N52B30AF",
+                    "description": "Б/у АКПП 6L45 от BMW 1 (E87) 2009, двигатель N52B30AF. Пробег 69 080 км, подтверждён аукционным листом. Артикул 24007614275. Гарантия, доставка по Москве и РФ."
+                },
+                {
+                    "title": "АКПП 6L45 BMW 1 2009 E87 N52B30AF",
+                    "description": "Контрактная АКПП 6L45 для BMW 1 (E87) 2009, мотор N52B30AF. Пробег 69 080 км, аукционный лист. Номер 24007614275. В наличии в Москве, возможна отправка."
+                },
+                {
+                    "title": "АКПП 6L45 BMW 1 2009 E87 N52B30AF",
+                    "description": "Автоматическая коробка передач 6L45, снята с BMW 1 (E87) 2009, двигатель N52B30AF. Пробег 69 080 км, аукционный лист. Артикул 24007614275. Гарантия, самовывоз и доставка."
+                }
+            ],
+            "ai_templates": {},
+            "selectors": {},
+            "semantic_pattern": "Контрактная {category_name} для {brand} {specs[Модель]} {specs[Год]} {specs[Кузов]} {specs[Двигатель]}"
+        },
+        "last_seen": "2026-05-04T01:02:37.932602"
+    },
+    "https://cartune-euro.ru/autopart-product/0100000064afc496ce0e51f9/": {
+        "fingerprint": "f34caf87d427a564d1734b49be328e49",
+        "raw_data": {
+            "h1_title": "АКПП 6L45 BMW 1 2009 E87 N52B30AF 24007614275",
+            "brand": "BMW",
+            "price_raw": "34999",
+            "oldprice_raw": "",
+            "currency": "RUB",
+            "images": [
+                "https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0006/86/0006_86_498.jpg",
+                "https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0006/86/0006_86_499.jpg",
+                "https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0006/86/0006_86_500.jpg",
+                "https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0006/86/0006_86_501.jpg",
+                "https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0006/86/0006_86_502.jpg"
+            ],
+            "specs": {
+                "Марка": "BMW",
+                "Модель": "1",
+                "Кузов": "E87",
+                "Двигатель": "N52B30AF",
+                "Год": "2009",
+                "Номер по производителю": "24007614275",
+                "Производитель": "BMW",
+                "Кросс-номера": "24007594322",
+                "Пробег": "77 872 км"
+            },
+            "available": true,
+            "category_name": "АКПП 6L45",
+            "category_usp": "",
+            "description_usp": "Контрактная АКПП 6L45 для BMW 1 (E87) 2009, двигатель N52B30AF, пробег 77 872 км",
+            "sales_notes": "Пробег 77 872 км, аукционный лист, доставка по РФ",
+            "custom_labels": [
+                "АКПП 6L45",
+                "BMW",
+                "Б/У",
+                "Контрактный"
+            ],
+            "variations": [
+                {
+                    "title": "АКПП 6L45 BMW 1 2009 E87 N52B30AF",
+                    "description": "Контрактная автоматическая коробка передач 6L45 для BMW 1 серии (E87) 2009 года с двигателем N52B30AF. Пробег 77 872 км, аукционный лист из Японии. Номер 24007614275."
+                },
+                {
+                    "title": "АКПП 6L45 BMW 1 2009 E87 N52B30AF",
+                    "description": "Оригинальная АКПП 6L45 от BMW 1 (E87) 2009, снята с авто. Пробег 77 872 км, подтвержден аукционным листом. Кросс-номер 24007594322."
+                },
+                {
+                    "title": "АКПП 6L45 BMW 1 2009 E87 N52B30AF",
+                    "description": "Контрактная коробка передач 6L45 для BMW 1 (E87) 2009, двигатель N52B30AF. Пробег 77 872 км, аукционный лист. Номер 24007614275, кросс 24007594322."
+                },
+                {
+                    "title": "АКПП 6L45 BMW 1 2009 E87 N52B30AF",
+                    "description": "Автоматическая КПП 6L45 для BMW 1 (E87) 2009, N52B30AF. Пробег 77 872 км, аукционный лист. Оригинальный номер 24007614275."
+                }
+            ],
+            "ai_templates": {},
+            "selectors": {},
+            "semantic_pattern": "Контрактная {category_name} {brand} {specs[Модель]} {specs[Кузов]} {specs[Год]} {specs[Двигатель]} {specs[Номер по производителю]}"
+        },
+        "last_seen": "2026-05-04T01:02:58.239954"
+    },
+    "https://cartune-euro.ru/autopart-product/0100000064afc496ce0dc5b9/": {
+        "fingerprint": "8231d223584a01ad220b29fa3a9ed4b7",
+        "raw_data": {
+            "h1_title": "АКПП 6L45 BMW 1 2008 E88 N46B20BD 24007575007",
+            "brand": "BMW",
+            "price_raw": "37999",
+            "oldprice_raw": "",
+            "currency": "RUB",
+            "images": [
+                "https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/47/0010_47_186.jpg",
+                "https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/47/0010_47_187.jpg",
+                "https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/47/0010_47_188.jpg",
+                "https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/47/0010_47_189.jpg",
+                "https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/47/0010_47_190.jpg"
+            ],
+            "specs": {
+                "Марка": "BMW",
+                "Модель": "1",
+                "Кузов": "E88",
+                "Двигатель": "N46B20BD",
+                "Год": "2008",
+                "Номер по производителю": "24007575007",
+                "Производитель": "BMW",
+                "Пробег": "73 616 км"
+            },
+            "available": true,
+            "category_name": "АКПП 6L45",
+            "category_usp": "",
+            "description_usp": "Контрактная АКПП 6L45 для BMW 1 (E88) 2008 г., двигатель N46B20BD, пробег 73 616 км",
+            "sales_notes": "Оригинальный пробег 73 616 км, аукционный лист из Японии",
+            "custom_labels": [
+                "АКПП 6L45",
+                "BMW",
+                "Б/У",
+                "Контрактный"
+            ],
+            "variations": [
+                {
+                    "title": "АКПП 6L45 BMW 1 2008 E88 N46B20BD",
+                    "description": "Контрактная автоматическая коробка передач 6L45 для BMW 1 серии (E88) 2008 года с двигателем N46B20BD. Оригинальный пробег 73 616 км, подтвержденный аукционным листом из Японии. Номер производителя 24007575007."
+                },
+                {
+                    "title": "АКПП 6L45 BMW 1 2008 E88 N46B20BD",
+                    "description": "Оригинальная контрактная АКПП 6L45 от BMW 1 (E88) 2008 г.в. Двигатель N46B20BD. Пробег 73 616 км. В наличии на складе в Москве. Гарантия качества."
+                },
+                {
+                    "title": "АКПП 6L45 BMW 1 2008 E88 N46B20BD",
+                    "description": "Контрактная АКПП 6L45 для BMW 1 (E88) 2008 года. Двигатель N46B20BD, номер 24007575007. Пробег 73 616 км. Аукционный лист из Японии. Доставка по РФ."
+                },
+                {
+                    "title": "АКПП 6L45 BMW 1 2008 E88 N46B20BD",
+                    "description": "Автоматическая коробка передач 6L45 контрактная для BMW 1 (E88) 2008 г. Двигатель N46B20BD. Пробег 73 616 км. Есть аукционный лист. Цена 37 999 руб."
+                }
+            ],
+            "ai_templates": {},
+            "selectors": {},
+            "semantic_pattern": "Контрактная {category_name} для {brand} {specs[Модель]} {specs[Год]} {specs[Кузов]} {specs[Двигатель]}"
+        },
+        "last_seen": "2026-05-04T01:03:17.346883"
+    },
+    "https://cartune-euro.ru/autopart-product/0100000064afc496ce0da4ef/": {
+        "fingerprint": "97a6b6fcbefddd45a524d228424ce936",
+        "raw_data": {
+            "h1_title": "АКПП 6L45 BMW 3 2009 E90 N46B20BD 24007614279",
+            "brand": "BMW",
+            "price_raw": "39999",
+            "oldprice_raw": "",
+            "currency": "RUB",
+            "images": [
+                "https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/35/0011_35_206.jpg",
+                "https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/35/0011_35_207.jpg",
+                "https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/35/0011_35_208.jpg",
+                "https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/35/0011_35_209.jpg",
+                "https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0011/35/0011_35_210.jpg"
+            ],
+            "specs": {
+                "Марка": "BMW",
+                "Модель": "3",
+                "Кузов": "E90",
+                "Двигатель": "N46B20BD",
+                "Год": "2009",
+                "Номер по производителю": "24007614279",
+                "Производитель": "BMW",
+                "Пробег": "114490 км",
+                "Тип": "АКПП 6L45"
+            },
+            "available": true,
+            "category_name": "АКПП 6L45",
+            "category_usp": "",
+            "description_usp": "Контрактная АКПП 6L45 для BMW 3 (E90) 2009. Пробег 114 490 км, аукционный лист",
+            "sales_notes": "Оригинал, пробег 114 490 км, аукционный лист, доставка по РФ",
+            "custom_labels": [
+                "АКПП 6L45",
+                "BMW",
+                "Б/У",
+                "Контрактный"
+            ],
+            "variations": [
+                {
+                    "title": "АКПП 6L45 BMW 3 2009 E90 N46B20BD 24007614279",
+                    "description": "Контрактная АКПП 6L45 для BMW 3 (E90) 2009. Оригинальный пробег 114 490 км. Есть аукционный лист. В наличии в Москве."
+                },
+                {
+                    "title": "АКПП 6L45 BMW 3 2009 E90 N46B20BD 24007614279",
+                    "description": "Оригинальная АКПП 6L45 с пробегом 114 490 км. Подходит на BMW 3 (E90) 2009. Двигатель N46B20BD. Гарантия."
+                },
+                {
+                    "title": "АКПП 6L45 BMW 3 2009 E90 N46B20BD 24007614279",
+                    "description": "Контрактная АКПП 6L45 от BMW 3 (E90) 2009. Пробег 114 490 км. Аукционный лист прилагается. Доставка по РФ."
+                },
+                {
+                    "title": "АКПП 6L45 BMW 3 2009 E90 N46B20BD 24007614279",
+                    "description": "АКПП 6L45 для BMW 3 (E90) 2009. Оригинал, пробег 114 490 км. В наличии в Москве. Возможна отправка в регионы."
+                }
+            ],
+            "ai_templates": {},
+            "selectors": {},
+            "semantic_pattern": "Контрактная {category_name} для {brand} {specs[Модель]} {specs[Кузов]} {specs[Год]} {specs[Двигатель]} {specs[Номер по производителю]}"
+        },
+        "last_seen": "2026-05-04T01:03:37.889032"
+    },
+    "https://cartune-euro.ru/autopart-product/0100000064afc496ce0e660f/": {
+        "fingerprint": "1f6b2f14234b04528b4ab4083d25e19e",
+        "raw_data": {
+            "h1_title": "АКПП 6L45 BMW 1 2008 E87 N52B30AF 24007568539",
+            "brand": "BMW",
+            "price_raw": "39999",
+            "oldprice_raw": "",
+            "currency": "RUB",
+            "images": [
+                "https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0006/29/0006_29_275.jpg",
+                "https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0006/29/0006_29_276.jpg",
+                "https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0006/29/0006_29_277.jpg",
+                "https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0006/29/0006_29_278.jpg",
+                "https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0006/29/0006_29_279.jpg"
+            ],
+            "specs": {
+                "Марка": "BMW",
+                "Модель": "1",
+                "Кузов": "E87",
+                "Двигатель": "N52B30AF",
+                "Год": "2008",
+                "Номер по производителю": "24007568539",
+                "Производитель": "BMW",
+                "Пробег": "92 550 км"
+            },
+            "available": true,
+            "category_name": "АКПП 6L45",
+            "category_usp": "",
+            "description_usp": "Контрактная АКПП 6L45 для BMW 1 (E87) 2008, двигатель N52B30AF, пробег 92 550 км",
+            "sales_notes": "Оригинальный пробег 92 550 км, аукционный лист, гарантия",
+            "custom_labels": [
+                "АКПП 6L45",
+                "BMW",
+                "Б/У",
+                "Контрактный"
+            ],
+            "variations": [
+                {
+                    "title": "АКПП 6L45 BMW 1 2008 E87 N52B30AF 24007568539",
+                    "description": "Контрактная АКПП 6L45 для BMW 1 (E87) 2008 года с двигателем N52B30AF. Оригинальный пробег 92 550 км, подтвержденный аукционным листом из Японии. Номер производителя 24007568539. В наличии на складе в Москве."
+                },
+                {
+                    "title": "АКПП 6L45 BMW 1 2008 E87 N52B30AF 24007568539",
+                    "description": "Оригинальная контрактная АКПП 6L45 для BMW 1 (E87) 2008. Двигатель N52B30AF, пробег 92 550 км. В комплекте аукционный лист. Гарантия качества. Доставка по Москве и РФ."
+                },
+                {
+                    "title": "АКПП 6L45 BMW 1 2008 E87 N52B30AF 24007568539",
+                    "description": "Контрактная АКПП 6L45 для BMW 1 (E87) 2008 года. Оригинальный пробег 92 550 км, аукционный лист. Номер 24007568539. Подходит для двигателя N52B30AF. В наличии, возможна отправка в регионы."
+                },
+                {
+                    "title": "АКПП 6L45 BMW 1 2008 E87 N52B30AF 24007568539",
+                    "description": "АКПП 6L45 контрактная для BMW 1 (E87) 2008. Двигатель N52B30AF, пробег 92 550 км. Аукционный лист прилагается. Гарантия. Самовывоз из Видного или доставка."
+                }
+            ],
+            "ai_templates": {},
+            "selectors": {},
+            "semantic_pattern": "Контрактная {category_name} для {brand} {specs[Модель]} ({specs[Кузов]}) {specs[Год]} года, двигатель {specs[Двигатель]}, пробег {specs[Пробег]}"
+        },
+        "last_seen": "2026-05-04T01:03:59.657728"
+    },
+    "https://cartune-euro.ru/autopart-product/0100000064afc496ce0e1ece/": {
+        "fingerprint": "1f6b2f14234b04528b4ab4083d25e19e",
+        "raw_data": {
+            "h1_title": "АКПП 6L45 BMW 1 2008 E87 N52B30AF 24007568539",
+            "brand": "BMW",
+            "price_raw": "39999",
+            "oldprice_raw": "",
+            "currency": "RUB",
+            "images": [
+                "https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/18/0008_18_354.jpg",
+                "https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/18/0008_18_355.jpg",
+                "https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/18/0008_18_356.jpg",
+                "https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/18/0008_18_357.jpg",
+                "https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0008/18/0008_18_358.jpg"
+            ],
+            "specs": {
+                "Марка": "BMW",
+                "Модель": "1",
+                "Кузов": "E87",
+                "Двигатель": "N52B30AF",
+                "Год": "2008",
+                "Номер по производителю": "24007568539",
+                "Производитель": "BMW",
+                "Пробег": "102099 км"
+            },
+            "available": true,
+            "category_name": "АКПП 6L45",
+            "category_usp": "",
+            "description_usp": "Контрактная АКПП 6L45 для BMW 1 (E87) 2008, двигатель N52B30AF, пробег 102099 км",
+            "sales_notes": "Пробег 102099 км, аукционный лист, доставка по РФ",
+            "custom_labels": [
+                "АКПП 6L45",
+                "BMW",
+                "Б/У",
+                "Контрактный"
+            ],
+            "variations": [
+                {
+                    "title": "АКПП 6L45 BMW 1 2008 E87 N52B30AF",
+                    "description": "Контрактная автоматическая коробка передач 6L45 для BMW 1 серии (E87) 2008 года с двигателем N52B30AF. Оригинальный пробег 102099 км, аукционный лист из Японии. Номер производителя 24007568539."
+                },
+                {
+                    "title": "АКПП 6L45 BMW 1 2008 E87 N52B30AF",
+                    "description": "Б/у АКПП 6L45 от BMW 1 (E87) 2008, мотор N52B30AF. Пробег 102099 км, подтверждён аукционным листом. Идеально подходит для замены. Доставка по РФ."
+                },
+                {
+                    "title": "АКПП 6L45 BMW 1 2008 E87 N52B30AF",
+                    "description": "Контрактная коробка передач 6L45 для BMW 1 (E87) 2008 г.в. Двигатель N52B30AF. Пробег 102099 км. В наличии в Москве. Гарантия."
+                },
+                {
+                    "title": "АКПП 6L45 BMW 1 2008 E87 N52B30AF",
+                    "description": "Автоматическая трансмиссия 6L45 для BMW 1 серии (E87) 2008 года. Оригинальный пробег 102099 км, аукционный лист. Номер 24007568539. Быстрая доставка."
+                }
+            ],
+            "ai_templates": {},
+            "selectors": {},
+            "semantic_pattern": "Контрактная {category_name} {brand} {specs[Модель]} {specs[Год]} {specs[Кузов]} {specs[Двигатель]}"
+        },
+        "last_seen": "2026-05-04T01:04:23.207809"
+    }
+}
